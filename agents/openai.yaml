@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 514"
+  short_description: "乱线折带：把照片焦点解构成粗彩线与黑线乱线团，其余化作折角色带并留素白空腔"
+  default_prompt: "Use $xxd-panel-514 to turn my photo into Scribble-Knot Chevrons artwork."

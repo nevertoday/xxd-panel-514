@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 514｜Scribble-Knot Chevrons: keeps the photo and rebuilds its subject as a conceptual scribble illustration on pure white. The focal area breaks into a tangled knot of thick coloured lines and black scribbles, the rest simplifies into angular chevron colour bands, with an unpainted single-line white cavity between them. Opaque flat-brush fills, dry-brush ragged endings, broken black contours and bold black dots sit slightly off-register. Hues follow the photo in bright-leaning, muted warm-cool tones with deep black; centred low with one stray line tail, clear margins and no lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-514 or asks for a conceptual scribble, tangled-line knot or chevron-band illustration from a photo.",
+  "short_description": "乱线折带：把照片焦点解构成粗彩线与黑线乱线团，其余化作折角色带并留素白空腔",
+  "zh-CN": {
+    "name": "乱线折带",
+    "tagline": "把照片焦点解构成彩黑乱线团，其余化作折角色带，中段留出素白空腔。",
+    "look": "上半留着原照片，真实的摄影风貌、细节和现场光影都在。下半换成纯白底色上的当代观念涂鸦插画：从照片里提炼主体，把视觉焦点解构成粗彩线与黑线交缠的乱线团，其余部分概括为折角几何色带，中段留出一片素白单线空腔。画法采用不透明宽笔平涂、干笔参差收边、断续墨线和粗黑圆点，线与色微微错位，让狂放缠绕和硬朗色块彼此对置；色相随照片而变，锁定中调偏亮、含灰雅调纯度，冷暖并置、浓黑点睛，对比明快，显得干净、松弛又俏皮。画面沿纵中轴展开、重心偏下，只向一侧逸出一条线尾微破对称达成均衡，下半的图文与留白大致相当，四周留出页边距且图文不碰画边，下边只留一线、顶部边距明显更大，空白处不加任何装饰，也不配任何文字，带出率性幽默的现代主义编辑气息。",
+    "traits": [
+      "纯白底彩黑乱线团",
+      "折角色带与干笔收边",
+      "中段素白单线空腔",
+      "断续墨线与粗黑圆点",
+      "含灰雅调冷暖并置",
+      "单侧线尾与无字留白"
+    ],
+    "good": [
+      "焦点自带缠绕感或细密质感的单个主体：一束满天星或绣球花、卷毛小狗、一碗拌面、枝干舒展的独树",
+      "繁密焦点与简洁大形形成对比的人像和静物：捧花遮脸的人、彩伞与双脚、圆润花瓶插花、花藤垂落的彩门",
+      "带有条纹、折线或清楚色块分区的物件与户外景：彩色热气球、彩墙小巷、花田与晴空、靠墙单车",
+      "冷暖色并置、轮廓清楚的日常照片，容易转成含灰雅调又对比明快的折角色带与乱线团"
+    ],
+    "poor": [
+      "需要保留写实五官、细腻明暗或严谨透视的肖像、建筑与精密器械（焦点会被解构成乱线团，其余概括成折角色带）",
+      "想保留暗黑压抑气氛、深色满底或高饱和荧光色块的照片（画法锁定纯白底色与中调偏亮的含灰雅调）",
+      "想让图形铺满画边出血、在留白里添装饰，或加上标题和句子的需求（设计留出页边距、不加装饰也不配任何文字）",
+      "缺乏明确视觉焦点、全屏挤满细碎人群或杂物的照片，难以提炼出乱线焦点、折角色带与素白空腔"
+    ]
+  },
+  "en": {
+    "name": "Scribble-Knot Chevrons",
+    "tagline": "Turns your photo into a tangled scribble knot, angular chevron bands and a white cavity on pure white.",
+    "look": "The upper half keeps the photograph as it was taken, with its real light, texture and detail intact. The lower half becomes a contemporary conceptual scribble illustration on a pure white ground: the subject is distilled so its focal area unravels into a tangled knot of thick coloured lines and black ink scribbles, the rest simplifies into angular chevron colour bands, and an unpainted single-line white cavity remains open between them. Opaque broad flat-brush fills, dry-brush ragged endings, broken black contour lines and bold black dots sit slightly off-register, colliding wild entanglement with crisp geometric blocks; hues follow the photograph while staying in a bright-leaning mid-key value and muted, lightly greyed chroma, juxtaposing warm and cool tones punctuated by deep black with crisp contrast for a clean, relaxed and playful mood. Composed along a vertical central axis with the visual weight anchored low, a single stray line tail trails to one side to lightly break symmetry into balance; imagery and white space stay roughly equal in the lower half, framed by clear margins on all sides with nothing touching the edges, only a hairline along the bottom and a distinctly taller top margin, nothing decorative added to the empty space, and no lettering, giving it a spontaneous, witty modernist editorial feel.",
+    "traits": [
+      "Tangled coloured and black scribble knot",
+      "Angular chevron bands with dry-brush ends",
+      "Unpainted single-line white cavity",
+      "Broken ink lines, bold dots, off-register fills",
+      "Muted warm-cool hues with deep black",
+      "Stray line tail, clear margins, no lettering"
+    ],
+    "good": [
+      "Single subjects with a naturally tangled, curly or clustered focal area: a bouquet of hydrangeas or baby's breath, a curly poodle, a bowl of noodles, a lone bare tree",
+      "Portraits and still lifes pairing a lively focus with a simple shape: someone holding flowers in front of their face, shoes peeking under a striped umbrella, blooms in a round vase, flowering vines over a painted door",
+      "Striped, geometric or colour-blocked objects and outdoor scenes: a chevron hot-air balloon, a painted alley, a yellow flower field under a blue sky, a bicycle against a coloured wall",
+      "Everyday photos with clear outlines and distinct warm and cool hues that translate cleanly into muted greyed bands and a crisp black-accented scribble knot"
+    ],
+    "poor": [
+      "Portraits, architecture or intricate machines that must keep realistic features, fine shading or strict perspective, since the focal area turns into a loose scribble knot and the rest into chevron bands",
+      "Dark, moody or neon-heavy photos meant to keep deep grounds or intensely saturated colours, as the illustration stays on pure white in bright-leaning muted hues",
+      "Requests for full-bleed shapes touching the edges, decorative fillers in the margins, or titles and captions, since the design keeps clear empty margins and carries no lettering",
+      "Crowded scenes or cluttered frames with no clear focal area to separate into a scribble knot, chevron bands and a white cavity"
+    ]
+  },
+  "ja": {
+    "name": "絡み線と折れ色帯",
+    "tagline": "写真の焦点を彩りと黒の乱れ線の塊にほどき、周囲を折れ色帯と素白の抜けで描きます。",
+    "look": "上半分は元の写真のまま、写実的な光や質感、細部が残ります。下半分は純白の地に描く現代的なコンセプチュアル落書きイラストになり、写真の主体を引き出して視線の焦点を太い色線と黒インクの絡み合う乱れ線の塊へと解体し、残りを折れ角のある幾何学的な色帯へまとめ、中ほどに塗らない単線の素白の空洞を残します。不透明な幅広の平筆塗り、かすれて不揃いに終わるドライブラシの筆先、途切れがちな墨の輪郭線と太い黒点を用い、線と色をわずかにずらして奔放な絡みと硬質な色面を対置させ、色相は写真に合わせつつ明るめの中調と灰みを帯びた落ち着いた彩度に整えて寒暖の色と濃い黒で引き締め、さっぱりと軽やかで茶目っ気のある対比を作ります。縦の中軸に沿って重心を下に据え、片側へすっと伸び出す線の尻尾で対称を軽く崩して釣り合いを取り、下半分の図と余白をほぼ同じ割合に保って周囲に縁へ触れない余白を設け、下辺はごく細い一筋だけ、上辺の余白ははっきりと広く取り、余白に飾りを足さず文字も入れずに、気ままで洒脱なモダニズム編集画の趣に仕上げます。",
+    "traits": [
+      "純白の地に彩りと黒の乱れ線",
+      "折れ角の色帯とかすれた筆先",
+      "中ほどの素白の単線空洞",
+      "途切れる墨線・太い黒点・版ずれ",
+      "灰みを帯びた寒暖色と濃い黒",
+      "片側の線尾・余白・文字なし"
+    ],
+    "good": [
+      "焦点に絡みや細やかな質感がある単体：かすみ草や紫陽花の花束、巻き毛の犬、一皿の麺、枝を広げた一本の木",
+      "動きのある焦点と簡潔な大形が対比をなす人物や静物：花束で顔を隠した人、縞の傘からのぞく靴、丸い花瓶の花、花枝が垂れる彩色の扉",
+      "縞模様や折れ線、色の区切りがはっきりした小物や風景：縞の熱気球、彩りある路地、菜の花畑と青空、壁に立てかけた自転車",
+      "輪郭が分かりやすく寒暖の色がそろう日常写真（落ち着いた灰みの色帯と軽快な乱れ線に映えます）"
+    ],
+    "poor": [
+      "写実的な顔立ち、繊細な陰影、正確な遠近感を保ちたい人物写真や建築・精密機械（焦点は乱れ線の塊に、周囲は折れ色帯に解体されます）",
+      "暗く重い雰囲気、暗い全面の地、強い蛍光色を残したい夜景や高彩度の写真（純白の地と明るめの中調・落ち着いた彩度に揃います）",
+      "画面の端まで裁ち落としにしたい、余白に飾りを足したい、題名や文章を入れたい場合（周囲に余白を保ち、飾りも文字も入れません）",
+      "視線の焦点が定まらず、大勢の人や細かな物で画面全体が詰まった写真（乱れ線、色帯、素白の空洞へ整理しにくくなります）"
+    ]
+  },
+  "ko": {
+    "name": "엉킨 선과 꺾인 색띠",
+    "tagline": "사진의 초점을 색선과 먹선의 엉킨 실타래로 풀고, 나머지를 꺾인 색띠와 흰 여백 구멍으로 그립니다.",
+    "look": "위쪽은 원래 사진 그대로여서 실제 빛과 질감, 세부가 남습니다. 아래쪽은 순백 바탕 위의 동시대 개념 낙서 일러스트로 바뀌어, 사진 속 주체를 추려 시선의 초점을 굵은 색선과 먹선이 뒤엉킨 난선 뭉치로 해체하고 나머지는 꺾인 기하학 색띠로 요약하며, 가운데에는 색을 칠하지 않은 단선의 하얀 빈 공간을 남깁니다. 불투명한 넓은 납작붓 평칠, 거칠게 갈라지며 끝나는 건식 붓끝, 끊어질 듯 이어지는 먹선과 굵은 검은 점을 써서 선과 색을 살짝 어긋나게 두어 분방한 엉킴과 단단한 색면을 맞세우고, 색조는 사진을 따르되 밝은 편인 중간 명도와 회기가 감도는 차분한 채도로 맞춰 차고 따뜻한 색에 짙은 검정으로 방점을 찍어 말끔하고 느긋하며 장난스러운 대비를 냅니다. 세로 중심축을 따라 무게를 아래에 두고 한쪽으로 길게 빠져나온 선 꼬리 하나로 대칭을 살짝 깨 균형을 잡으며, 아래쪽 그림과 여백을 비슷하게 맞추고 사방에 가장자리와 닿지 않는 여백을 두되 아래쪽은 아주 가는 한 줄만, 위쪽 여백은 확연히 넓게 남기며, 빈 곳에 아무 장식도 더하지 않고 글자도 넣지 않아 자유롭고 재치 있는 모더니즘 편집화 분위기를 이룹니다.",
+    "traits": [
+      "순백 바탕의 색·먹 난선 뭉치",
+      "꺾인 기하학 색띠와 건식 붓끝",
+      "가운데 단선 하얀 빈 공간",
+      "끊긴 먹선·굵은 흑점·선색 어긋남",
+      "회기 도는 한난 대비와 짙은 검정",
+      "한쪽 선 꼬리·여백·무문자"
+    ],
+    "good": [
+      "초점에 자연스러운 엉킴이나 풍성한 질감이 있는 단일 주체: 안개꽃이나 수국 꽃다발, 곱슬털 강아지, 비빔면 한 그릇, 가지가 뻗은 외나무",
+      "복잡한 초점과 단순한 큰 형태가 대비되는 인물과 정물: 꽃다발로 얼굴을 가린 사람, 줄무늬 우산 아래 내민 신발, 둥근 화병의 꽃, 꽃덩굴 드리운 색문",
+      "줄무늬·꺾인 선·색면 구분이 뚜렷한 사물과 야외 풍경: 줄무늬 열기구, 색벽 골목, 유채꽃밭과 파란 하늘, 벽에 기대 둔 자전거",
+      "윤곽이 분명하고 따뜻한 색과 차가운 색이 함께 있는 일상 사진(회기 도는 차분한 색띠와 경쾌한 난선으로 잘 옮겨집니다)"
+    ],
+    "poor": [
+      "사실적인 얼굴 표정, 섬세한 명암, 엄격한 원근을 그대로 지켜야 하는 인물 사진이나 건축물·정밀 기계(초점이 난선 뭉치로 풀리고 나머지는 꺾인 색띠로 줄어듭니다)",
+      "어둡고 무거운 분위기, 짙은 전면 배경, 강한 형광색을 살려야 하는 야경이나 고채도 사진(순백 바탕과 밝은 중명도의 차분한 채도로 고정됩니다)",
+      "가장자리 끝까지 꽉 차는 풀블리드, 여백 속 장식, 제목이나 문구를 넣고 싶은 경우(사방 여백을 남기고 장식도 글자도 넣지 않습니다)",
+      "분명한 시선 초점 없이 수많은 인파나 자잘한 물건으로 가득 찬 사진(난선 초점, 꺾인 색띠, 하얀 빈 공간으로 나누기 어렵습니다)"
+    ]
+  },
+  "ar": {
+    "name": "خربشات وشرائط منكسرة",
+    "tagline": "يفكّك بؤرة صورتك إلى عقدة خربشات ملونة وسوداء، ويختصر الباقي في شرائط منكسرة وفراغ أبيض.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت، بما فيها من ضوء طبيعي وملمس وتفاصيل حقيقية. يصير النصف السفلي رسماً مفاهيمياً معاصراً بأسلوب الخربشة على أرضية بيضاء خالصة، يستخلص موضوع الصورة فيفكّك بؤرتها إلى عقدة متشابكة من خطوط ملونة سميكة وخربشات حبر أسود، ويختزل الباقي في شرائط لونية هندسية منكسرة الزوايا، تاركاً في الوسط تجويفاً أبيض غير ملوّن يحدّه خط مفرد. يُنفَّذ بملء عريض معتم بفرشاة مسطّحة، ونهايات جافة مشرشرة، وخطوط حبر متقطّعة ونقاط سوداء عريضة، مع إزاحة طفيفة بين الخط واللون تصطدم فيها العفوية المتشابكة بالكتل الهندسية الحادة؛ وتتبع الألوان الصورة وتستقر في قيمة متوسطة مائلة إلى السطوع وتشبع هادئ يمازجه الرمادي الخفيف، فتتجاور الألوان الدافئة والباردة بنقاط سوداء داكنة وتباين ناصع ينقل إحساساً نظيفاً ومسترخياً ومرحاً. يتوازن التكوين على محور رأسي مركزي بثقل منخفض وذيل خط شارد يمتد إلى جانب واحد ليكسر التماثل بلطف، ويتعادل الرسم والبياض تقريباً في النصف السفلي، مع هوامش واضحة من الجهات كلها لا يمسّ فيها شيء الحواف، وهامش سفلي كخيط رفيع مقابل هامش علوي أوسع بوضوح، من دون أي زخرفة في الفراغ ومن دون أي كتابة، في حسّ تحريري حداثي عفوي وطريف.",
+    "traits": [
+      "عقدة خربشات ملونة وسوداء على أبيض خالص",
+      "شرائط هندسية منكسرة بنهايات فرشاة جافة",
+      "تجويف أبيض غير ملوّن بخط مفرد",
+      "خطوط حبر متقطّعة ونقاط سوداء وإزاحة لونية",
+      "ألوان دافئة وباردة هادئة مع أسود داكن",
+      "ذيل خط شارد وهوامش واضحة بلا كتابة"
+    ],
+    "good": [
+      "عناصر مفردة لها بؤرة متشابكة أو مجعّدة أو كثيفة: باقة زهور الكوبية أو الجيبسوفيلا، كلب بودل مجعّد الفراء، وعاء معكرونة، شجرة عارية متشعّبة الأغصان",
+      "صور أشخاص وطبيعة صامتة تجمع بؤرة حيوية بشكل بسيط: شخص يحجب وجهه بباقة زهور، حذاءان يطلّان من تحت مظلة مخططة، زهور في مزهرية مستديرة، متسلّقات مزهرة فوق باب ملون",
+      "أشياء ومشاهد خارجية ذات خطوط أو شرائط أو كتل لونية واضحة: منطاد مخطط بالزوايا، زقاق بألوان زاهية، حقل أزهار صفراء تحت سماء زرقاء، دراجة مسندة إلى جدار ملون",
+      "صور يومية بمحيط واضح وألوان دافئة وباردة متمايزة تتحول بنقاء إلى شرائط هادئة وعقدة خربشات بارزة بالأسود"
+    ],
+    "poor": [
+      "صور الوجوه والمباني والآلات الدقيقة التي يلزمها الحفاظ على الملامح الواقعية والتظليل الدقيق والمنظور الصارم، إذ تتحول البؤرة إلى عقدة خربشات والباقي إلى شرائط منكسرة",
+      "الصور الليلية أو القاتمة أو شديدة النيون التي يُراد فيها بقاء خلفيات داكنة أو ألوان فاقعة، لأن الرسم يلتزم أرضية بيضاء خالصة وألواناً متوسطة هادئة",
+      "طلب أشكال ممتدة إلى الحواف، أو زخارف في الفراغ، أو إضافة عناوين وعبارات، فالتصميم يبقي الهوامش فارغة ولا يحمل أي كتابة",
+      "المشاهد المزدحمة بالحشود أو المليئة بالتفاصيل المبعثرة بلا بؤرة واضحة يمكن فصلها إلى عقدة خربشات وشرائط وتجويف أبيض"
+    ]
+  }
+}
