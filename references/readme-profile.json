@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 514｜Scribble-Knot Chevrons: keeps the photo and rebuilds its subject as a conceptual scribble illustration on pure white. The focal area breaks into a tangled knot of thick coloured lines and black scribbles, the rest simplifies into angular chevron colour bands, with an unpainted single-line white cavity between them. Opaque flat-brush fills, dry-brush ragged endings, broken black contours and bold black dots sit slightly off-register. Hues follow the photo in bright-leaning, muted warm-cool tones with deep black; centred low with one stray line tail, clear margins and no lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-514 or asks for a conceptual scribble, tangled-line knot or chevron-band illustration from a photo.",
-  "short_description": "乱线折带：把照片焦点解构成粗彩线与黑线乱线团，其余化作折角色带并留素白空腔",
+  "short_description": "彩黑乱线团·宽笔干刷平涂·白墙挂画：把照片焦点解构成粗彩线与黑线乱线团，其余化作折角色带并留素白空腔",
   "zh-CN": {
-    "name": "乱线折带",
+    "name": "彩黑乱线团·宽笔干刷平涂·白墙挂画",
+    "old_name": "乱线折带",
+    "open": "像把一团彩色毛线扯散了，绕着轮廓胡乱缠上几圈，底下再刷几道折角色带，松快又利落。",
+    "points": [
+      {
+        "title": "裹成线团还是那只羊",
+        "text": "草坡白绵羊那张，白毛被绕成了黄、蓝、粉交缠的线团，可耳朵里那抹粉红没动，立耳和黑鼻头也老实留着。身子再乱，你照样认得出是它。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "密线里空出一张脸",
+        "text": "泳池仰漂的女孩那张，头发和水波缠成了青蓝和粉橙的密线团，侧脸却留成白纸，只点上红唇和睫毛。涂得越少画面越透气，密线围着这块空白，整张图立刻就敞亮了。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "线条和色块得拆开分工：粗彩线配黑线绕成线团，负责在前头抢眼，后头再用宽笔干刷的折角色带托底，把架子撑住。写提示词的时候把这两套笔法分开写，线再乱也不会散。",
+    "trick_prompt": "纯白底涂鸦插画，主体由粗彩线与黑线缠成乱线团，局部留素白空腔，背景刷折角几何色带，散落黑圆点，不配文字。",
+    "when": "冷暖对比鲜明的照片：草地上的牛羊、满树的橘子，或者泳池里的人。",
     "tagline": "把照片焦点解构成彩黑乱线团，其余化作折角色带，中段留出素白空腔。",
     "look": "上半留着原照片，真实的摄影风貌、细节和现场光影都在。下半换成纯白底色上的当代观念涂鸦插画：从照片里提炼主体，把视觉焦点解构成粗彩线与黑线交缠的乱线团，其余部分概括为折角几何色带，中段留出一片素白单线空腔。画法采用不透明宽笔平涂、干笔参差收边、断续墨线和粗黑圆点，线与色微微错位，让狂放缠绕和硬朗色块彼此对置；色相随照片而变，锁定中调偏亮、含灰雅调纯度，冷暖并置、浓黑点睛，对比明快，显得干净、松弛又俏皮。画面沿纵中轴展开、重心偏下，只向一侧逸出一条线尾微破对称达成均衡，下半的图文与留白大致相当，四周留出页边距且图文不碰画边，下边只留一线、顶部边距明显更大，空白处不加任何装饰，也不配任何文字，带出率性幽默的现代主义编辑气息。",
     "traits": [
